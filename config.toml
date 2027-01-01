@@ -1,0 +1,21 @@
+[theme]
+base = "light"
+primaryColor = "#7B2FBE"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EFF0F7"
+textColor = "#2B2438"
+linkColor = "#7B2FBE"
+borderColor = "#DAD6E8"
+showWidgetBorder = true
+baseRadius = "10px"
+baseFontSize = 15
+font = "Montserrat:https://fonts.googleapis.com/css2?family=Montserrat:wght@300..800&display=swap, 'Segoe UI', Arial, sans-serif"
+headingFontWeights = [700, 700, 600]
+dataframeHeaderBackgroundColor = "#EFF0F7"
+
+[theme.sidebar]
+backgroundColor = "#3D1A71"
+secondaryBackgroundColor = "#5C3297"
+textColor = "#FFFFFF"
+primaryColor = "#D9A622"
+borderColor = "#6B47A3"
